@@ -1,0 +1,74 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6fa;
+  font-family: Arial, sans-serif;
+  color: #252a34;
+}
+
+.sidebar {
+  min-height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid #eeeeee;
+}
+
+.menu-item {
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  color: #777;
+  cursor: pointer;
+}
+
+.menu-item.active {
+  background: #e9efff;
+  color: #315efb;
+  font-weight: bold;
+}
+
+.summary-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #eeeeee;
+}
+
+.summary-card p {
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.summary-card h2 {
+  font-weight: bold;
+}
+
+.task-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #eeeeee;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.task-item:last-child {
+  border-bottom: none;
+}
+
+.task-item h6 {
+  margin-bottom: 5px;
+}
+
+.task-item small {
+  color: #888;
+}
